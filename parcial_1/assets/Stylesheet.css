@@ -1,0 +1,181 @@
+h1
+{
+    size: 10px;
+    place-items: center;
+    font-size: 2.2rem !important;
+    color: black;
+    text-align: center !important;
+    margin: -6.2rem 0 1.68rem 0 !important;
+    font-size: 3%(30rem, 26.275rem + 15.686vw, 40rem);
+}
+
+a{
+    text-align:left;
+    color: black !important;
+}
+body 
+{
+    background-image: url('img/paticas.webp');;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main
+{
+    flex: 1 0 auto;
+}
+.icon-nav {
+    height: auto;
+    width: 72px;
+    margin-top: 10px;
+    border-radius: 50%;
+    margin-left: 26px;
+    
+}
+.iconic-nav{
+    height: auto;
+    width: 177px;
+    margin-top: 30px;
+    border-radius: 50%;
+    margin-left: 26px;
+    padding: 16px 21px;
+}
+
+nav {
+    color: #fff;
+    background-color: #c3e3e7 !important;
+    width: 100%;
+    height: 86px !important;
+    line-height: 56px !important;
+}
+.navi{
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    height: 86px;
+}
+
+
+.page-footer {
+    padding-top:20px !important;
+    color: #fbd5d5;
+    background-color: #c3e3e7 !important;
+}
+.black-text{
+    color: black !important;
+}
+
+.logo{
+    width: 35px !important;
+
+}
+.es-logo{
+    margin-bottom: 10px;
+}
+
+.btn {
+  border: none; 
+  color: white; 
+  padding: 12px 5px; 
+  cursor: pointer!important; 
+  border-radius: 5px; 
+  display: inline-block;
+  margin: 150px;
+  font-size: 20px !important;
+  vertical-align: bottom!important;
+  width: 150px!important;
+  height:150px!important;
+  border-radius: 50%!important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  
+}
+.material-icons{
+    font-size: 24px !important;
+    vertical-align: middle;
+    padding: 0;
+    line-height: 86px;
+}
+
+.formulario{
+    margin: 50px auto;
+    width: 400px;
+    background: #bac2e7e8;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+
+.boton-atras{
+    background-color: #ff4081 !important;
+    color: white !important;
+    text-align: left; 
+    margin-top: 30px; 
+    margin-left: 10px;
+}
+
+.btn_comida{
+    background-image:url(img/comida_perro.webp) !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.btn_juguete{
+    background-image:url(img/juguete_conejo.webp) !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.btn_ropa{
+    background-image:url(img/gato_ropa.webp) !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+.cerrar_sesion{
+                background: #ff4444; 
+                color: white; 
+                border: none; 
+                padding: 5px 10px; 
+                border-radius: 3px; 
+                cursor: pointer;
+                font-size: 12px;
+}
+
+.mapa{
+    width: 250px;
+    height: 150px;
+    border:0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+.brand-logo{
+    display: flex !important;
+    align-items: center !important;
+}
+.brand-name{
+    font-size: 2rem; 
+    font-weight: bold; 
+    margin-left: 10px;
+    text-align: ;
+}
+.container {
+
+  padding: 1rem;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  flex-grow: 1;
+}
+
+.blog-post {
+    background: #a3a8c0dc;
+    padding: 6.4rem;
+    border-radius: 0.5rem;
+}

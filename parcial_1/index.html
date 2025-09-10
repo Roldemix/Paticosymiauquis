@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/Stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+<body>
+    <nav>
+        <div class="nav-wrapper">
+          <a href="" class="brand-logo"><img class="icon-nav" src="assets/img/WhatsApp-Image-2025-09-02-at-16.04.11.webp" alt="logo">       <span class="brand-name">Paticos & Miauquis</span></a>
+          <ul id="nav-mobile" class="right hide-on-med-and-down">
+            <li><a class="navi" href="carrito.html"><i class="material-icons">dd_shopping_cart</i><span id="contador-carrito">0</span></a></li>            
+            <li><a class="navi" href="Nosotros.html">Nosotros</a></li>
+            <li><a class="navi">productos </a></li>
+            <li><a href="inicio-sesion.html"  class="navi">inicio sesion</a></li>
+          </ul>
+        </div>
+      </nav>
+      
+
+       <div>
+
+
+          <button class="btn btn_comida" onclick="agregarAlCarrito({
+            id: 1,
+            nombre: 'Comida Premium',
+            precio: 25000.0,
+            imagen: 'assets/img/comida_perro.webp',
+            descripcion: 'Comida de alta calidad'
+          })"></button>
+          <button class="btn btn_juguete" onclick="agregarAlCarrito({
+            id: 2,
+            nombre: 'juguete Especial',
+            precio: 10000.0,
+            imagen: 'assets/img/juguete_conejo.webp',
+            descripcion: 'Edición limitada'
+          })"></button>
+          <button class="btn btn_ropa" onclick="agregarAlCarrito({
+            id: 3,
+            nombre: 'ropa de mascota',
+            precio: 15000.0,
+            imagen: 'assets/img/gato_ropa.webp',
+            descripcion: 'Lo mas comodo para tu mascota'
+          })"></button>
+
+
+      </div>
+      
+           <main></main><footer class="page-footer">
+                <div class="container">
+                  <div class="row">
+                    <div class="col l6 s12">
+                    <a class="brand-logo"><img class="iconic-nav" src="assets/img/WhatsApp-Image-2025-09-02-at-16.04.11.webp" alt="logo" ></a>
+                    <a href="" ><img class="mapa" src="assets/img/mapa.webp" alt=""></a>
+                      <h5 class="black-text"></h5>
+                      <p class="black-text"><img src="images/Captura-de-pantalla-2025-08-21-145330.webp" alt=""></p>
+                    </div>
+
+                    
+                    <div class="col l4 offset-l2 s12">
+                      <h5 class="black-text">Contactos</h5>
+                      <ul>
+                        <li><a class="black-text" href="#!"><img class="logo" src="assets/img/whatsapp-logo-png_seeklogo-168310.webp" alt="logo whats">+56977607666 </a></li><br>
+                        <li><a class="black-text"href="#!"><img class="logo" src="assets/img/IG-Logo-Silhouette-Free-PNG-Image.webp" alt="logo ig">@paticos&miauquis</a></li><br>
+                        <li><a class="black-text" href="#!"><img class="logo" src="assets/img/x-twitter-logo-on-black-circle-5694247.webp" alt="logo x">@patis&miaus</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="footer-copyright">
+                  <div class="container">
+                  © 2025 Copyright Text
+                  <a class="black-text"href="#!">More Links</a>
+                  </div>
+                </div>
+              </footer>
+
+ 
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script src="assets/Agregar_carrito.js"></script>
+<script src="assets/inicio_sesion.js"></script>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/Stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+         <nav>
+        <div class="nav-wrapper">
+          <a href="" class="brand-logo"><img class="icon-nav" src="assets/img/WhatsApp-Image-2025-09-02-at-16.04.11.webp" alt="logo">       <span class="brand-name">Paticos & Miauquis</span></a>
+          <li><p ><a class="waves-effect waves-light btn-small boton-atras" href="index.html">atras ♥</a></p></li>
+          <ul id="nav-mobile" class="right hide-on-med-and-down">
+          </ul>
+        </div>
+      </nav>
+
+      <div class="container" style="margin-top: 30px; margin-bottom: 50px;">
+        <h3 class="center-align">🛒 Mi Carrito de Compras</h3>
+        
+        <!-- Contenedor para los productos del carrito -->
+        <div id="productos-carrito" class="row">
+          <!-- Los productos se mostrarán aquí dinámicamente -->
+        </div>
+        
+        <!-- Mensaje cuando el carrito está vacío -->
+        <div id="carrito-vacio" class="center-align" style="display: none;">
+          <h5>Tu carrito está vacío</h5>
+          <p>¡Agrega algunos productos desde la <a href="index.html">página principal</a>!</p>
+        </div>
+        
+        <!-- Resumen del carrito -->
+        <div id="resumen-carrito" class="row" style="display: none;">
+          <div class="col s12 m6 offset-m3">
+            <div class="card">
+              <div class="card-content">
+                <span class="card-title">Resumen de Compra</span>
+                <p><strong>Total de productos: <span id="total-productos">0</span></strong></p>
+                <p><strong>Total a pagar: $<span id="total-precio">0.00</span></strong></p>
+              </div>
+              <div class="card-action center-align">
+                <button class="btn waves-effect waves-light" style="background-color: #c3e3e7; color: black;" onclick="procesarCompra()">
+                  Procesar Compra
+                </button>
+                <button class="btn waves-effect waves-light red lighten-2" onclick="vaciarCarritoCompleto()">
+                  Vaciar Carrito
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <main></main><footer class="page-footer">
+                <div class="container">
+                  <div class="row">
+                    <div class="col l6 s12">
+                    <a class="brand-logo"><img class="iconic-nav" src="assets/img/WhatsApp-Image-2025-09-02-at-16.04.11.webp" alt="logo" ></a>
+                      <h5 class="black-text"></h5>
+                      <p class="black-text"><img src="images/Captura-de-pantalla-2025-08-21-145330.webp" alt=""></p>
+                    </div>
+
+                    
+                    <div class="col l4 offset-l2 s12">
+                      <h5 class="black-text">Contactos</h5>
+                      <ul>
+                        <li><a class="black-text" href="#!"><img class="logo" src="assets/img/whatsapp-logo-png_seeklogo-168310.webp" alt="logo whats">+56977607666 </a></li><br>
+                        <li><a class="black-text"href="#!"><img class="logo" src="assets/img/IG-Logo-Silhouette-Free-PNG-Image.webp" alt="logo ig">@paticos&miauquis</a></li><br>
+                        <li><a class="black-text" href="#!"><img class="logo" src="assets/img/x-twitter-logo-on-black-circle-5694247.webp" alt="logo x">@patis&miaus</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="footer-copyright">
+                  <div class="container">
+                  © 2025 Copyright Text
+                  <a class="black-text"href="#!">More Links</a>
+                  </div>
+                </div>
+              </footer>
+    
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script src="assets/Agregar_carrito.js"></script>
+</html>
