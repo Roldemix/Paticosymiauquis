@@ -16,40 +16,55 @@
           <ul id="nav-mobile" class="right hide-on-med-and-down">
             <li><a class="navi" href="carrito.html"><i class="material-icons">dd_shopping_cart</i><span id="contador-carrito">0</span></a></li>            
             <li><a class="navi" href="Nosotros.html">Nosotros</a></li>
-            <li><a class="navi">productos </a></li>
+            <li><a class="navi" href="Blog.html">Blog</a></li>
             <li><a href="inicio-sesion.html"  class="navi">inicio sesion</a></li>
           </ul>
         </div>
       </nav>
       
 
-       <div>
-
-
-          <button class="btn btn_comida" onclick="agregarAlCarrito({
-            id: 1,
-            nombre: 'Comida Premium',
-            precio: 25000.0,
-            imagen: 'assets/img/comida_perro.webp',
-            descripcion: 'Comida de alta calidad'
-          })"></button>
-          <button class="btn btn_juguete" onclick="agregarAlCarrito({
-            id: 2,
-            nombre: 'juguete Especial',
-            precio: 10000.0,
-            imagen: 'assets/img/juguete_conejo.webp',
-            descripcion: 'Edición limitada'
-          })"></button>
-          <button class="btn btn_ropa" onclick="agregarAlCarrito({
-            id: 3,
-            nombre: 'ropa de mascota',
-            precio: 15000.0,
-            imagen: 'assets/img/gato_ropa.webp',
-            descripcion: 'Lo mas comodo para tu mascota'
-          })"></button>
-
-
+    <div class="welcome-container">
+      <div class="welcome-text">
+        <h2>¡Bienvenido a Paticos & Miauquis!</h2>
+        <p>Tu tienda de confianza para consentir a tus mascotas. Descubre productos únicos, de calidad y con mucho amor para todos tus amigos peludos y emplumados.</p>
       </div>
+      <div class="welcome-image">
+        <div class="image-placeholder"></div>
+      </div>
+    </div>
+
+    <div class="productos-botones">
+      <div class="producto-btn">
+        <button class="btn btn_comida" onclick="agregarAlCarrito({
+          id: 1,
+          nombre: 'Comida Premium',
+          precio: 25000.0,
+          imagen: 'assets/img/comida_perro.webp',
+          descripcion: 'Comida de alta calidad'
+        })"></button>
+        <div class="titulo-boton">Comida Premium</div>
+      </div>
+      <div class="producto-btn">
+        <button class="btn btn_juguete" onclick="agregarAlCarrito({
+          id: 2,
+          nombre: 'juguete Especial',
+          precio: 10000.0,
+          imagen: 'assets/img/juguete_conejo.webp',
+          descripcion: 'Edición limitada'
+        })"></button>
+        <div class="titulo-boton">Juguete Especial</div>
+      </div>
+      <div class="producto-btn">
+        <button class="btn btn_ropa" onclick="agregarAlCarrito({
+          id: 3,
+          nombre: 'ropa de mascota',
+          precio: 15000.0,
+          imagen: 'assets/img/gato_ropa.webp',
+          descripcion: 'Lo mas comodo para tu mascota'
+        })"></button>
+        <div class="titulo-boton">Ropa de Mascota</div>
+      </div>
+    </div>
       
            <main></main><footer class="page-footer">
                 <div class="container">
